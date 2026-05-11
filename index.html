@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Ucapan Spesial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="emoji">✨</div>
+        <h1>Semangat Belajar!</h1>
+        <p>Halaman ini dibuat dengan <b>HTML & CSS</b> pertama aku. Langkah kecil menuju developer hebat!</p>
+        <button class="btn" onclick="tambahPesan()">Klik Pesan Rahasia</button>
+        <p id="pesan-rahasia" style="display:none; margin-top:15px; color:#ff6b6b; font-weight:bold;">
+            Kamu Cantik Banget Sayang, I Love You! 
+        </p>
+    </div>
+
+    <script>
+        function tambahPesan() {
+            const pesan = document.getElementById('pesan-rahasia');
+            pesan.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
